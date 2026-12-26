@@ -1,0 +1,40 @@
+<p align="center"><img src="pfp-ascii.svg" alt="anontzi" width="420" /></p>
+
+<div align="center">
+
+### Hi, I'm anontzi 👋
+
+I build **[Brainblox](https://brainblox.world)**: a voxel world you walk inside an AI model stored on Solana, and the post-quantum tools around it.
+
+[brainblox.world](https://brainblox.world) · [Docs](https://docs.brainblox.world) · [X @brainbloxsol](https://x.com/brainbloxsol) · [npm](https://www.npmjs.com/package/brainblox-openrelay) · [Hugging Face](https://huggingface.co/brainblox)
+
+</div>
+
+---
+
+### What I'm working on
+
+- **Brainblox game**: walk through every byte of a real AI model as voxel blocks. Three models to pick from (Q404, Lite, Core), stored on Solana's post-quantum Edgenet, and the chat works offline. Players sign in with their own ML-DSA-44 key.
+- **Q404**: our own tiny model that turns a chat message into a signed swap order, offline. Players can teach it from inside the game (Teach Q404), and each version ships its dataset on Solana mainnet. Also on [Hugging Face](https://huggingface.co/brainblox/q404) and npm (`brainblox-q404`).
+- **BloxVault**: live on Solana mainnet, a vault only your ML-DSA-44 key can move. Orders are signed offline, posted to an open yard and executed by anyone, and the program checks every signature itself. Verified build, open source, SDK on npm. The bunker UI for it is in testing.
+- **The bunker**: an offline app to build and sign orders, going online only to sync.
+- **CHECK**: an in-game terminal that clones a GitHub repo and checks it locally (Lean 4 proofs and Rust), with the AI explaining the errors offline.
+- **Brainblox for Minecraft**: the same model as a Minecraft-style map with AI chat in the game.
+- **Solana post-quantum**: shared our mainnet numbers on transaction size for SIMD-0742 in [discussion #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795), and working through the Solana Quantum Readiness Challenges.
+
+### Repos
+
+| Repo | What it is |
+|---|---|
+| [brainblox](https://github.com/anontzi/brainblox) | The game and brainblox.world. Every byte of an AI model is a block, every piece is a transaction signed with ML-DSA-44. Runs in the browser or terminal, chat works offline. |
+| [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) | BloxVault: the Solana program, SDK (`npm install brainblox-openrelay`) and relayer. Post-quantum vaults, orders signed offline, executed by anyone. |
+| [brainblox-docs](https://github.com/anontzi/brainblox-docs) | The docs at docs.brainblox.world. |
+| [brainblox-lean](https://github.com/anontzi/brainblox-lean) | Give it a GitHub link and your own computer checks the code: Lean 4 proofs with Lean, Rust with cargo check. The engine behind the CHECK terminal. |
+| [brainblox-minecraft](https://github.com/anontzi/brainblox-minecraft) | A Minecraft-style world built from the bytes of a real AI model. One block = one byte. Not an official Minecraft product. |
+| [brainblox-bunker](https://github.com/anontzi/brainblox-bunker) | The bunker: build and sign orders offline with your ML-DSA-44 key, go online only to sync. |
+
+### Stack
+
+Rust (pinocchio) · Solana · ML-DSA-44 · JavaScript / Node · Three.js · llama.cpp / wllama · Python · Java (Fabric) · Lean 4 · VitePress
+
+<sub>Issues and pull requests are welcome on every repo.</sub>
