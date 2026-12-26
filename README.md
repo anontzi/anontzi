@@ -2,9 +2,9 @@
 
 <div align="center">
 
-### Hi, I'm anontzi 👋
+### anontzi · Brainblox research
 
-I build **[Brainblox](https://brainblox.world)**: a voxel world you walk inside an AI model stored on Solana, and the post-quantum tools around it.
+We are the small team behind **[Brainblox](https://brainblox.world)**. We research post-quantum signing on Solana and ship what we learn as open source: a voxel world you walk inside an AI model stored on chain, and the post-quantum tools around it.
 
 [brainblox.world](https://brainblox.world) · [Docs](https://docs.brainblox.world) · [X @brainbloxsol](https://x.com/brainbloxsol) · [npm](https://www.npmjs.com/package/brainblox-openrelay) · [Hugging Face](https://huggingface.co/brainblox)
 
@@ -12,15 +12,15 @@ I build **[Brainblox](https://brainblox.world)**: a voxel world you walk inside 
 
 ---
 
-### What I'm working on
+### What we're working on
 
 - **Brainblox game**: walk through every byte of a real AI model as voxel blocks. Three models to pick from (Q404, Lite, Core), stored on Solana's post-quantum Edgenet, and the chat works offline. Players sign in with their own ML-DSA-44 key.
 - **Q404**: our own tiny model that turns a chat message into a signed swap order, offline. Players can teach it from inside the game (Teach Q404), and each version ships its dataset on Solana mainnet. Also on [Hugging Face](https://huggingface.co/brainblox/q404) and npm (`brainblox-q404`).
-- **BloxVault**: live on Solana mainnet, a vault only your ML-DSA-44 key can move. Orders are signed offline, posted to an open yard and executed by anyone, and the program checks every signature itself. Verified build, open source, SDK on npm. The bunker UI for it is in testing.
+- **BloxVault**: live on Solana mainnet, a vault only your ML-DSA-44 key can move. Orders are signed offline, posted to an open yard and executed by anyone, and the program checks every signature itself. Verified build, open source, SDK on npm, usable by anyone in the bunker.
 - **The bunker**: an offline app to build and sign orders, going online only to sync.
 - **CHECK**: an in-game terminal that clones a GitHub repo and checks it locally (Lean 4 proofs and Rust), with the AI explaining the errors offline.
 - **Brainblox for Minecraft**: the same model as a Minecraft-style map with AI chat in the game.
-- **Solana post-quantum**: shared our mainnet numbers on transaction size for SIMD-0742 in [discussion #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795), and working through the Solana Quantum Readiness Challenges.
+- **Research**: we measure what post-quantum signatures cost on Solana in real mainnet transactions and share it. Our numbers on transaction size went to SIMD-0742 in [discussion #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795), and we passed all 10 Solana Quantum Readiness Challenges.
 
 ### Repos
 
