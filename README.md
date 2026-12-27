@@ -1,4 +1,4 @@
-<p align="center"><img src="pfp-ascii.svg" alt="anontzi" width="420" /></p>
+<p align="center"><img src="pfp-heads.svg" alt="anontzi" width="700" /></p>
 
 <div align="center">
 
