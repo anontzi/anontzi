@@ -14,8 +14,9 @@ We are the small team behind **[Brainblox](https://brainblox.world)**. We resear
 
 ### What we're working on
 
-- **Brainblox game**: walk through every byte of a real AI model as voxel blocks. Three models to pick from (Q404, Lite, Core), stored on Solana's post-quantum Edgenet, and the chat works offline. Players sign in with their own ML-DSA-44 key.
-- **Q404**: our own tiny model that turns a chat message into a signed swap order, offline. Players can teach it from inside the game (Teach Q404), and each version ships its dataset on Solana mainnet. Also on [Hugging Face](https://huggingface.co/brainblox/q404) and npm (`brainblox-q404`).
+- **Q404 Spark**: our own chat model, 10.4 million parameters, trained from scratch. 20 MB, runs on your device with the internet off. Coming soon to the website, and going up on Solana mainnet now.
+- **Brainblox game**: walk through every byte of a real AI model as voxel blocks. It is moving to Q404 Spark; Qwen and SmolLM2, stored on Solana's post-quantum Edgenet, will run from the terminal. Players sign in with their own ML-DSA-44 key.
+- **Q404-0.1**: our own tiny model that turns a chat message into a signed swap order, offline. Players can teach it from inside the game (Teach Q404), and each version ships its dataset on Solana mainnet. Also on [Hugging Face](https://huggingface.co/brainblox/q404) and npm (`brainblox-q404`).
 - **BloxVault**: live on Solana mainnet, a vault only your ML-DSA-44 key can move. Orders are signed offline, posted to an open yard and executed by anyone, and the program checks every signature itself. Verified build, open source, SDK on npm, usable by anyone in the bunker.
 - **BloxVault v2 bounty**: every order needs two signatures, the wallet's and an ML-DSA-44 key's, and the wallet's private key is published. The program is final (upgrade authority revoked), its rules are modelled in Lean, and 10 SOL sits in the vault for whoever can move it without the second key: [brainblox.world/bounty](https://brainblox.world/bounty).
 - **Card hunt** (coming soon, in internal testing): real graded trading cards held as NFTs on Solana, hidden in the game. Collect the letters B R A I N B L O X of a card to win it. Holding 1.5M $BBLX is required, and there is no wallet connect. The escrow contract is on mainnet and not audited.
